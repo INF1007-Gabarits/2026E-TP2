@@ -1,6 +1,6 @@
 # TP2 : Programmation orientée objet — SocialPoly 2026
 
-:alarm_clock: Date de remise : **Le XX juillet 2026 à 23:59**
+:alarm_clock: Date de remise : **Le 14 Juin 2026 à 23:59**
 
 :mailbox_with_mail: **À remettre sur GitHub Classroom** (vous devez utiliser les commandes git vues au TP0)
 
